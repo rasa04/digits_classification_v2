@@ -1,0 +1,6 @@
+# pip install --no-cache-dir --force-reinstall -r requirements.txt
+# Uncomment for windows: --index-url https://download.pytorch.org/whl/cu128
+
+torch
+torchvision
+torchaudio
